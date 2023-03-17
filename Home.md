@@ -1,3 +1,3 @@
 # ThreeBodyTimeLine
 
-[ThreeBodyTimeLine](https://github.com/shaosu/ThreeBodyTimeLine/TimeLine/ThreeBodyTimeLine.html)
+[ThreeBodyTimeLine](https://github.com/shaosu/ThreeBodyTimeLine/tree/main/TimeLine/ThreeBodyTimeLine.html)
